@@ -1,0 +1,17 @@
+# Dataset - download from UCI instead
+data.csv
+
+# Generated outputs from pipeline
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
